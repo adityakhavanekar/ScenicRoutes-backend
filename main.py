@@ -42,7 +42,7 @@ def scenic_waypoints(req: RouteRequest):
         (req.source_lon, req.source_lat),
         (req.dest_lon, req.dest_lat)
     ])
-    corridor = route_line.buffer(0.3)
+    corridor = route_line.buffer(1.0)
 
     candidates = []
     seen_names = set()
